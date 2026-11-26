@@ -12,6 +12,11 @@ Sou Engenheiro de Inteligência Artificial e Advogado Tributarista (OAB/PE), uni
 Python | FastAPI | LangGraph, LangFuse | ChromaDB | FastEmbed (ONNX/CPU) | Rank-BM25 | HuggingFace | Scikit-Learn, TensorFlow/Keras | OpenCV, EasyOCR | Pytest, Pydantic | SQL, PostgreSQL, SQLite | Streamlit | Azure Container Apps | Docker, Kubernetes | GitHub Actions
 
 
+### Pesquisa reproduzível
+
+- **[AIRWAY](https://github.com/marcosjcn94-bit/rnaseq-agent-task)** · Reanálise pareada de RNA-seq com PyDESeq2, referência em R/DESeq2 e avaliação científica offline. [DOI da versão](https://doi.org/10.5281/zenodo.24572540)
+- **[When Spectra Overlap](https://github.com/marcosjcn94-bit/spectral-mixture-benchmark)** · Benchmark de otimização restrita em 7.525 misturas espectrais simuladas, com validação por solução analítica. [DOI da versão](https://doi.org/10.5281/zenodo.24572262)
+
 ### 📫 Como me encontrar:
 
 *   **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/marcos-cabral-netto-658895108/)
