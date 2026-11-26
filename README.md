@@ -14,7 +14,7 @@ Python | FastAPI | LangGraph, LangFuse | ChromaDB | FastEmbed (ONNX/CPU) | Rank-
 
 ### Pesquisa reproduzível
 
-- **[AIRWAY](https://github.com/marcosjcn94-bit/rnaseq-agent-task)** · Reanálise pareada de RNA-seq com PyDESeq2, referência em R/DESeq2 e avaliação científica offline. [DOI da versão](https://doi.org/10.5281/zenodo.24572540)
+- **[AIRWAY](https://github.com/marcosjcn94-bit/rnaseq-agent-task)** · Reanálise pareada de RNA-seq com PyDESeq2, referência em R/DESeq2 e avaliação científica offline. [DOI da versão](https://doi.org/10.5281/zenodo.24572737)
 - **[When Spectra Overlap](https://github.com/marcosjcn94-bit/spectral-mixture-benchmark)** · Benchmark de otimização restrita em 7.525 misturas espectrais simuladas, com validação por solução analítica. [DOI da versão](https://doi.org/10.5281/zenodo.24572262)
 
 ### 📫 Como me encontrar:
